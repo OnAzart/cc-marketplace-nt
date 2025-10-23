@@ -1,0 +1,13 @@
+{
+"name": "cc-marketplace-nt",
+"owner": {
+"name": "Nazar"
+},
+"plugins": [
+{
+  "name": "cc-plugin-nt",
+  "source": "./cc-plugin-nt",
+  "description": "My first test plugin"
+}
+]
+}

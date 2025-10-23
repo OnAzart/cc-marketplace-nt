@@ -1,0 +1,8 @@
+{
+"name": "cc-plugin-nt",
+"description": "Mine simple greeting plugin to learn the basics",
+"version": "1.0.0",
+"author": {
+"name": "Nazar Tutyn"
+}
+}
