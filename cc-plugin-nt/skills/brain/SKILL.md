@@ -50,8 +50,9 @@ In a repo with `STATE.md`, take the content from it.
 **brief** — plan for today, ≤10 lines:
 1. Done yesterday (`completedAt` -P1D).
 2. ≤3 picks for today from the current cycle's Todo/In Progress: one LIFE, one BUILD, one free; Urgent first. One line each with the reason.
-3. Every `🙋 Needs Nazar` item, plus the count of unresolved reflections.
+3. Every `🙋 Needs Nazar` item, plus the count of unresolved reflections, plus one diary signal if any (see **journal**).
 4. Active projects whose last update is older than 14 days → ask pause / kill / continue.
+5. Ask once: write today's focus into the diary? On yes → **journal** write.
 WIP rule: ≤2 BUILD projects In Progress; flag a third.
 
 **research <issue>** — set `🤖 Agent working`; gather facts; post one comment memo: question · 2–3 options · recommendation · sources. Then set `🙋 Needs Nazar`.
@@ -66,6 +67,12 @@ WIP rule: ≤2 BUILD projects In Progress; flag a third.
 - Triage → set `Idea Tier`, `Impact`, `Effort`, `Why now?`; score big ones with `mine/CLAUDE/playbook/problem-scorecard.md`.
 - He says "будуємо" → Linear project under initiative "Розвиток: дохід >$15k/міс"; row `Idea Status` = Promoted, `URL` = Linear project link.
 - Cancelled / Someday → one line in `Kill / Park reason`; never resurrect without a new reason.
+
+**journal** — Notion DB "щоденник" (`collection://81762760-a856-461b-935f-b15231a0b9f7`) is **his** space. Read freely, write almost never.
+- Read (for brief, resume, reflect): last 7 entries tagged `Daily`, plus the latest `GTD weekly`. Look for unchecked items that repeat 3+ days, "Чого уникав", energy in "Ретро", and the trend in `Оцінка Щастя` / `Оцінка продуктивності`. Report in chat or as a reflect "від агента", never inside the diary.
+- Write only one thing: the focus line in today's entry, under the italic "Що ОДНЕ…" prompt in "Що треба зробити". Format: `🤖 фокус: <≤8 words>`, lowercase, his words, no punctuation. One per day; replace your own 🤖 line, never add a second.
+- Only if today's entry already exists; never create entries. Never edit, tick, delete or reorder his lines; never fill Ретро, Вдячний or ratings.
+- Diary item that is a real task and repeats 3+ days → offer **capture** in chat; don't move it yourself.
 
 **triage** — every Backlog issue with no project (inbox) gets team, project, Sphere, state, or `Canceled` with a one-line reason. Report as a list of moves.
 
