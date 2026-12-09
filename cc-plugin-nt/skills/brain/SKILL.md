@@ -20,7 +20,7 @@ Write **terse**: titles ≤8 words, descriptions ≤3 lines, project updates exa
 | Project `Побут` (LIFE) | standing bucket for one-off chores; never closed |
 | Project update | worklog: Зроблено · Де зупинився · Далі |
 | Issue | ≤1 day of work. Bigger → split or new project |
-| Issue label group `Sphere` | health · money · family · sport · learning · home · career. Exactly one |
+| Issue label group `Sphere` | health · money · family · sport · learning · home · career · travel. Exactly one |
 | Label `agent:research` | an agent researches it async |
 | Cycle | 1 week, Monday start, both teams |
 
