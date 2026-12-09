@@ -16,8 +16,8 @@ Write **terse**: titles ≤8 words, descriptions ≤3 lines, project updates exa
 | Team `BUILD` (key ONA) | products, code, own systems |
 | Team `LIFE` | personal: tails, health, home, family |
 | Project | an epic with an end. Description: Навіщо · Успіх = · Kill якщо |
-| Project label group `Goal` | `Life OS` · `Хвости` · `Розвиток`. One per project |
-| Project `Побут` (LIFE) | standing bucket for one-off chores; never closed |
+| Initiative | `Life OS` · `Хвости закрити` · `Розвиток: дохід >$15k/міс`. One per project |
+| Projects `Побут`, `Подорожі` (LIFE) | standing buckets (chores; trips/visas, one trip = issue with departure due date); never closed |
 | Project update | worklog: Зроблено · Де зупинився · Далі |
 | Issue | ≤1 day of work. Bigger → split or new project |
 | Issue label group `Sphere` | health · money · family · sport · learning · home · career · travel. Exactly one |
@@ -64,7 +64,7 @@ WIP rule: ≤2 BUILD projects In Progress; flag a third.
 **idea** — product/income ideas live in Notion DB "💡 Ідеї 💡" (`collection://01387e68-6997-4c26-aaf9-9f5fbb2df027`), not Linear.
 - New row: `Name`, `Idea Status` = Inbox, `Tags`, `Notes` ≤3 lines: problem · who pays · first test.
 - Triage → set `Idea Tier`, `Impact`, `Effort`, `Why now?`; score big ones with `mine/CLAUDE/playbook/problem-scorecard.md`.
-- He says "будуємо" → Linear project under initiative "Розвиток"; row `Idea Status` = Promoted, `URL` = Linear project link.
+- He says "будуємо" → Linear project under initiative "Розвиток: дохід >$15k/міс"; row `Idea Status` = Promoted, `URL` = Linear project link.
 - Cancelled / Someday → one line in `Kill / Park reason`; never resurrect without a new reason.
 
 **triage** — every Backlog issue with no project (inbox) gets team, project, Sphere, state, or `Canceled` with a one-line reason. Report as a list of moves.
