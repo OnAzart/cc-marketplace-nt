@@ -1,6 +1,6 @@
 ---
 name: brain
-description: Nazar's task and project system in Linear (workspace onazart). Use when he says capture/запиши/додай таску, asks what to do today or for a brief/бриф/план, asks where a project stopped/resume/де я зупинився, ends a work session (log the worklog), asks to research something async, or asks to triage the inbox. Covers both BUILD (products, code, systems) and LIFE (personal) work.
+description: Nazar's task and project system in Linear (workspace onazart). Use when he says capture/запиши/додай таску, asks what to do today or for a brief/бриф/план, asks where a project stopped/resume/де я зупинився, ends a work session (log the worklog), asks to research something async, asks to triage the inbox, or shares a thought/decision/feeling to reflect on. Covers both BUILD (products, code, systems) and LIFE (personal) work.
 ---
 
 # brain
@@ -35,7 +35,7 @@ Project status `Backlog` = paused (no Paused status on this plan); mark the upda
 3. Needs digging → add `agent:research`, state `🤖 Agent working`.
 4. Reply with one line per issue: `ID · title · project`.
 
-Habits (sleep, food), feelings, journal → not Linear; tell him it belongs in the Notion journal.
+Habits (sleep, food), feelings, thoughts → not Linear; use **reflect**.
 
 **log** — at the end of any work session on a project. `save_status_update` type project, health set honestly, body exactly:
 ```
@@ -50,11 +50,16 @@ In a repo with `STATE.md`, take the content from it.
 **brief** — plan for today, ≤10 lines:
 1. Done yesterday (`completedAt` -P1D).
 2. ≤3 picks for today from the current cycle's Todo/In Progress: one LIFE, one BUILD, one free; Urgent first. One line each with the reason.
-3. Every `🙋 Needs Nazar` item.
+3. Every `🙋 Needs Nazar` item, plus the count of unresolved reflections.
 4. Active projects whose last update is older than 14 days → ask pause / kill / continue.
 WIP rule: ≤2 BUILD projects In Progress; flag a third.
 
 **research <issue>** — set `🤖 Agent working`; gather facts; post one comment memo: question · 2–3 options · recommendation · sources. Then set `🙋 Needs Nazar`.
+
+**reflect** — thoughts, decisions, feelings, insights go to Notion DB "Думки, рішення, відчуття, інсайти" (`collection://0cf6085f-ca44-4d35-8c64-3d4783d1e055`).
+- `Що` = one-line title; `Опис` ≤3 lines in his words; `Тип` Рішення/Думка/Інсайт; `Топік` (Я, Life, Стосунки, Рідня, Друзі, Finance, Engineering, Відкриття, Хочу, Досягнення); `Resolved` unchecked.
+- Unchecked `Resolved` = waits for his look. If it implies an action, also **capture** it and put the issue ID in `Опис`.
+- Push one yourself when you notice a pattern in his days (avoided task, repeated blocker, energy drop). Mark it "від агента".
 
 **triage** — every Backlog issue with no project (inbox) gets team, project, Sphere, state, or `Canceled` with a one-line reason. Report as a list of moves.
 
