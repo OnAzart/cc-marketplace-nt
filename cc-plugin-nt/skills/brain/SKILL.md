@@ -1,6 +1,6 @@
 ---
 name: brain
-description: Nazar's task and project system in Linear (workspace onazart). Use when he says capture/запиши/додай таску, asks what to do today or for a brief/бриф/план, asks where a project stopped/resume/де я зупинився, ends a work session (log the worklog), asks to research something async, asks to triage the inbox, or shares a thought/decision/feeling to reflect on. Covers both BUILD (products, code, systems) and LIFE (personal) work.
+description: Nazar's task and project system in Linear (workspace onazart). Use when he says capture/запиши/додай таску, asks what to do today or for a brief/бриф/план, asks where a project stopped/resume/де я зупинився, ends a work session (log the worklog), asks to research something async, asks to triage the inbox, shares a thought/decision/feeling to reflect on, or has a new product/income idea. Covers both BUILD (products, code, systems) and LIFE (personal) work.
 ---
 
 # brain
@@ -60,6 +60,12 @@ WIP rule: ≤2 BUILD projects In Progress; flag a third.
 - `Що` = one-line title; `Опис` ≤3 lines in his words; `Тип` Рішення/Думка/Інсайт; `Топік` (Я, Life, Стосунки, Рідня, Друзі, Finance, Engineering, Відкриття, Хочу, Досягнення); `Resolved` unchecked.
 - Unchecked `Resolved` = waits for his look. If it implies an action, also **capture** it and put the issue ID in `Опис`.
 - Push one yourself when you notice a pattern in his days (avoided task, repeated blocker, energy drop). Mark it "від агента".
+
+**idea** — product/income ideas live in Notion DB "Vibe Projects" (`collection://2f499a81-bffa-80b8-9f23-000ba325e2a1`), not Linear.
+- New row: `Name`, `Dev Status` = Not started, `Marketing Status` = 💤 Silent, body ≤3 lines: problem · who pays · first test.
+- Analyzing = score it with `mine/CLAUDE/playbook/problem-scorecard.md`.
+- He says "будуємо" → Linear project under initiative "Розвиток", set row to Building with the Linear link.
+- Dead = one-line verdict in the body; never resurrect without a new reason.
 
 **triage** — every Backlog issue with no project (inbox) gets team, project, Sphere, state, or `Canceled` with a one-line reason. Report as a list of moves.
 
